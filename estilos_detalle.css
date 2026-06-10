@@ -1,0 +1,302 @@
+* {
+    text-decoration: none;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --rosa: #e98ca3;
+    --blanco: #f7f5f2;
+    --amarillo: #ffbf28;
+    --verde: #63a050;
+    --negro: #1a1615;
+}
+
+@font-face {
+    font-family: Glass Antiqua;
+    src: url(fonts/GlassAntiqua-Regular.ttf);
+}
+
+@font-face {
+    font-family: Gowun Batang;
+    src: url(fonts/GowunBatang-Regular.ttf);
+}
+
+@font-face {
+    font-family: Gowun Batang Bold;
+    src: url(fonts/GowunBatang-Bold.ttf);
+}
+
+body {
+    background-image: url(img/fondos/fondodetalle.png);
+}
+
+/* Estilos NAV */
+
+#fondonav {
+    position: fixed;
+    top: -5;
+    left: 0;
+    width: 100%;
+    height: 6.5em;
+    z-index: 120;
+    opacity: 0.8;
+}
+
+nav {
+    position: fixed;
+    display: flex;
+    width: 100%;
+    top: 0.9em;
+    margin: 0 auto;
+    z-index: 120;
+    justify-content: space-around;
+}
+
+
+
+nav a {
+    z-index: 120;
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    flex-direction: row;
+    gap: 0.3em;
+
+    font-family: "Glass Antiqua";
+    font-size: 1.3em;
+    color: var(--blanco);
+    text-decoration: none;
+}
+
+nav a img {
+    display: block;
+    width: 1.2em;
+    height: auto;
+}
+
+#botonesnav a::after {
+    content: "";
+    position: absolute;
+    bottom: 1px;
+    left: 50%;
+    width: 0;
+    height: 1px;
+    background-color: var(--blanco);
+    transition: 0.3s;
+}
+
+#botonesnav a:hover::after {
+    width: 100%;
+    left: 0;
+}
+
+#botonesnav {
+    display: flex;
+    gap: 3em;
+}
+
+#linkHome img {
+    display: inline-block;
+    width: auto;
+    height: 2.5em;
+    transition: 0.8s;
+}
+
+#linkHome img:hover {
+    transform: scale(1.1);
+}
+
+
+/* Estilos Div Detalles */
+
+#DivDetalles {
+    padding-top: 20vh;
+    display: flex;
+    flex-wrap: wrap;
+    width: 80%;
+    margin: 0 auto;
+}
+
+#DivDetalles h1 {
+    font-family: Glass Antiqua;
+    display: block;
+    width: 100%;
+    margin-bottom: 1em;
+    font-size: 3em;
+}
+
+#textoDetalle {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    width: 60%;
+    justify-content: end;
+    padding-bottom: 3em;
+    font-family: Gowun Batang;
+
+}
+
+#textoDetalle li{
+    margin-top: 0.5em;
+}
+
+#textoDetalle strong {
+    font-family: Glass Antiqua;
+    color: var(--negro);
+    font-size: 1.2em;
+    font-weight: normal;
+}
+
+#textoDetalle li::marker {
+     color: #63a050;
+  display: inline-block; width: 1em;
+  margin-left: -1em}
+
+#imagenDetalle {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+
+}
+
+#DivDetalles img {
+    margin-bottom: 1em;
+    height: 60vh;
+    border-radius: 1em;
+    object-fit: cover;
+}
+
+#botones {
+    width: 400px;
+    text-align: center;
+    gap: 4em;
+
+}
+
+#botones button {
+    width: 25px;
+    height: 25px;
+    border-style: none;
+    border-radius: 7em;
+    background-color: #1a161540;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    border: #f7f5f2ef 8px solid;
+}
+
+@keyframes cambiarFoto {
+    0% {
+        opacity: 0;
+        transform: scale(.95) rotate(-2deg);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1) rotate(0deg);
+    }
+}
+
+.animar {
+    animation: cambiarFoto .4s ease;
+}
+
+
+/* Sugerencias random segun categoría */
+
+#sugerencias {
+    margin-top: 15vh;
+    position: relative;
+    width: 100%;
+    height: 50vh;
+}
+
+
+#sugerencias h2 {
+    padding-top: 2em;
+    font-size: 2.5em;
+    font-family: Glass Antiqua;
+    text-align: center;
+}
+
+.sugerenciasrandom {
+    position: absolute;
+    width: min(80%, 1000px);
+    height: 100vh;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.sugerencia {
+    position: absolute;
+    z-index: 100;
+    overflow: hidden;
+    display: block;
+}
+
+.sugerencia img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    overflow: hidden;
+    transition: 0.8s;
+    border-radius: 1em;
+}
+.sugerencia:hover img {
+   transform: scale(1.1);
+}
+
+.sug1 {
+    width: 30%;
+    height: 35vh;
+    top: 45vh;
+    left: 10%;
+    transform: rotate(30deg);
+}
+
+.sug2 {
+    width: 30%;
+    height: 55vh;
+    top: 30vh;
+    left: 35%;
+    transform: rotate(-16deg);
+}
+
+.sug3 {
+    width: 28%;
+    height: 40vh;
+    top: 36vh;
+    right: 8%;
+    transform: rotate(10deg);
+}
+
+
+
+.cinta {
+    position: absolute;
+    z-index: 105;
+    width: 8em;
+    height: auto;
+}
+
+.cinta1 {
+    top: 62vh;
+    width: 9em;
+    left: 0%;
+    transform: rotate(240deg);
+}
+
+.cinta2 {
+    top: 32vh;
+    left: 22%;
+    width: 10em;
+    transform: rotate(120deg);
+}
+
+.cinta3 {
+    top: 70vh;
+    right: 3%;
+    width: 12em;
+    height: 4em;
+    transform: rotate(145deg);
+}

@@ -1,0 +1,126 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos_coleccion.css">
+    <title>Coleccion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Glass+Antiqua&family=Gowun+Batang&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <img id="fondonav" src="img/fondos/fondonav.png">
+    
+    <nav>
+        <a href="home.html" id="linkHome">
+        <img src="img/extras/logo.png" alt="">
+    </a>
+        <div id="botonesnav">
+        <a href="coleccion.html">
+            Gestionar colección
+            <img src="img/icons/coleccion.svg" alt="">
+        </a>
+        <a href="">
+            Sobre mi
+            <img src="img/icons/user.svg" alt="">
+        </a>
+        </div>
+    </nav>
+
+    <main id="coleccion">
+
+        <h1>Mi colección</h1>
+
+        <div id="filtro">
+            <input type="text" name="" id="inpBuscador" placeholder="Encuentra lo que estás buscando">
+            <div id="input_div">
+                <select id="selectCategoria">
+                </select>
+                <select id="selectDate">
+                </select>
+                <select id="selectFavoritos">
+                </select>
+            </div>
+            <button id="btnAbrirGestor">Gestionar hallazgos</button>
+        </div>
+
+        <div id="contenedor_hallazgos">
+
+        </div>
+
+    </main>
+
+
+    
+
+<div id="modalGestor" class="modal">
+  <div class="modal-contenido">
+    <button id="btnCerrarGestor">
+        <p>X</p>
+    </button>
+
+    <form id="formAgregarHallazgo">
+        <h1>Registrar un <br>nuevo hallazgo</h1>
+
+        <label for="">Nombre del hallazgo</label>
+        <input type="text" id="nombreHallazgo" placeholder="Nombre">
+
+        <label for="">Describílo</label>
+        <textarea id="descripcionHallazgo" placeholder="Descripción"></textarea>
+
+        <label for="">Adjunta imagen(es)</label>
+        <input type="text" id="imagenHallazgo" placeholder="Ruta de imagen principal">
+
+        <label for="">Selecciona categorías</label>
+        <select id="categoriaHallazgo">
+        </select>
+
+        <label for="">Cuándo lo encontraste</label>
+        <input type="date" id="fechaHallazgo">
+
+        <label for="">Dónde lo encontraste</label>
+        <input type="text" id="lugarHallazgo" placeholder="Lugar de encuentro">
+        
+        <label for="">De qué material es</label>
+        <input type="text" id="materialHallazgo" placeholder="Material">
+
+        <label for="">Cuáles son sus colores principales</label>
+        <input type="text" id="colorHallazgo" placeholder="Color principal">
+        
+        <label for="">En qué estado se encuentra</label>
+        <input type="text" id="estadoHallazgo" placeholder="Estado">
+
+        <label for="">Razones para guardarlo</label>
+        <textarea id="motivoHallazgo" placeholder="¿Por qué te interesó?"></textarea>
+
+        <label for="">Por cuánto lo conseguiste:</label>
+        <input type="number" id="precioHallazgo" placeholder="Precio">
+        
+        <label for="">Marca</label>
+        <input type="text" id="marcaHallazgo" placeholder="Marca">
+
+        <label for="">Notas adicionales</label>
+        <textarea id="notasHallazgo" placeholder="Notas"></textarea>
+
+        <button type="submit">Registrar hallazgo</button>
+
+        <ul id="erroresFormulario"></ul>
+        <p id="confirmacionFormulario"></p>
+
+    </form>
+
+    <section id="columnaEliminar">
+        <h2>Eliminar hallazgos</h2>
+        <p id="contadorGestor"></p>
+        <div id="listaGestor"></div>
+    </section>
+
+  </div>
+</div>
+
+     <script src="datos.js"></script>
+    <script src="scriptcoleccion.js"></script>
+
+</body>

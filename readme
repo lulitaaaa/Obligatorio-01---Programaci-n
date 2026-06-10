@@ -1,0 +1,63 @@
+# Obligatorio 01 - Lucía Turielli
+ 
+
+## Descripción de la web
+Keepsake es una plataforma web diseñada para registrar, organizar y conservar objetos curiosos o hallazgos personales. El sistema permite crear un archivo digital de objetos encontrados, almacenando información relevante sobre cada uno de ellos, como su descripción, categoría, fecha de hallazgo, materiales, colores, estado de conservación y otros datos opcionales.
+
+El objetivo es ofrecer un espacio donde los usuarios puedan documentar objetos que consideran especiales, ya sea por su valor estético, histórico, sentimental o simplemente por la curiosidad que generan.
+
+## Funcionalidades implementadas
+### Página de inicio
+ - Slider automático de imágenes destacadas.
+- Visualización aleatoria de tres hallazgos de la colección.
+- Acceso directo a la colección (en navegador) y a los detalles de los hallazgos sugeridos.
+- Dos secciones de información acerca de la web para el usuario.
+
+### Colección de hallazgos
+- Visualización de todos los elementos registrados.
+- Buscador por nombre.
+- Filtro por categoría.
+- Filtro por fecha de registro (usando Date).
+- Filtro por favoritos (usando datos tipo boolean).
+- Aplicación simultánea de múltiples filtros (logrado con asistencia de ChatGPT)
+- Acceso a Gestor de Colección.
+- Acceso a la página de detalle de cada hallazgo.
+
+### Gestor de Colección
+- Formulario para agregar nuevos hallazgos.
+- Validación de formulario mediante JavaScript.
+- Mensajes de error específicos para cada campo.
+- Mensaje de confirmación al registrar correctamente un hallazgo.
+- Eliminación de hallazgos mediante confirmación previa (con alert).
+- Actualización dinámica de la colección (funcional, sus detalles son visibles).
+
+### Página de detalle
+- Visualización completa de la información del objeto.
+- Slider de imágenes del hallazgo (con botones funcionales y animación de transición).
+- Recomendaciones de otros hallazgos relacionados (usando random y por categoría).
+- Navegación entre distintos objetos de la colección.
+
+### Persistencia de datos
+- Uso de LocalStorage para conservar los hallazgos agregados o eliminados por el usuario. (logrado con asistencia de ChatGPT)
+- Recuperación automática de la colección almacenada al recargar la página.
+
+
+## Aclaraciones relevantes
+- Los campos obligatorios del formulario son: nombre, descripción e imagen.
+- El resto de los campos son opcionales y pueden quedar vacíos.
+- Los datos agregados por el usuario se almacenan localmente en el navegador mediante LocalStorage.
+- Para restablecer la colección original es necesario eliminar los datos guardados en LocalStorage.
+- El proyecto fue desarrollado utilizando HTML, CSS y JavaScript puro, sin librerías externas.
+- La estética de la web se basa en la propia razón de ser del sitio: recopilar hallazgos peculiares del usuario, como un diario íntimo, un scrapbook. Por lo tanto, se buscó una estética más vintage, alejándose de ciertos principios UX/UI, como las grillas rígidas y alineadas, componentes estandarizados, imágenes rectas y limpias, etc.). Aún así, para facilitar la visualización de ciertos datos como la colección completa, o el detalle, se acercan a una visual más ordenada y limpia que la homepage.
+
+## Uso de herramientas de asistencia
+Durante el desarrollo del proyecto se utilizaron herramientas de inteligencia artificial como apoyo para:
+- Resolución de errores de programación en JavaScript y CSS.
+- Implementación de funcionalidades específicas como filtros simultáneos, animaciones de sliders, formularios de verificación completa, LocalStorage y manipulación del DOM.
+- Asistencia en la depuración y optimización de código.
+- Redacción y corrección de textos descriptivos presentes en la interfaz y documentación.
+
+La planificación general, la estructura del sistema, el diseño visual, la identidad gráfica, la organización de contenidos y la integración final de todas las funcionalidades fueron realizadas por la autora del proyecto.
+
+
+## Gracias por leer.
